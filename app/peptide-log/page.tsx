@@ -4,7 +4,7 @@ import LegalShell, { Card, PEPTIDE_LOG } from "./LegalShell";
 
 export const metadata: Metadata = {
   title: { absolute: "PepTree: Peptide Tracker & Shot Reminder" },
-  description: "PepTree is a calm, private tracker for your peptide, GLP-1 and injection schedule. No account, no ads, data stays on your iPhone.",
+  description: "PepTree tracks your peptide and GLP-1 doses, food and weight in one calm plan. Reminders, AI calorie counting and a weight forecast.",
   alternates: { canonical: PEPTIDE_LOG.base },
 };
 
@@ -17,13 +17,14 @@ export default function PeptideLogHome() {
           <li>Log a dose with one tap, or straight from the reminder.</li>
           <li>Any schedule: every day, specific days, every few days, cycles.</li>
           <li>Vial stock, injection site rotation and a full history.</li>
-          <li>No account, no ads, no tracking. Your data stays on your iPhone.</li>
+          <li>Daily calorie and protein targets, food logging from a photo, and a weight trend against your goal.</li>
+          <li>Private and backed up. No ads, and we never sell your data.</li>
         </ul>
       </Card>
       <div className="grid gap-4 md:grid-cols-3">
         {[
           { href: "/peptide-log/support", t: "Support", d: "Questions and contact" },
-          { href: "/peptide-log/privacy", t: "Privacy policy", d: "What we store (on your phone only)" },
+          { href: "/peptide-log/privacy", t: "Privacy policy", d: "What we store and why" },
           { href: "/peptide-log/terms", t: "Terms of use", d: "The rules for using the app" },
         ].map((x) => (
           <Link key={x.href} href={x.href} className="rounded-3xl bg-white/90 p-5 hover:bg-white transition">

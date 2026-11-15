@@ -5,7 +5,7 @@ export const PEPTIDE_LOG = {
   company: "Rexatech",
   email: "rexatechin@gmail.com",
   base: "https://dietly.life/peptide-log",
-  updated: "November 9, 2026",
+  updated: "November 15, 2026",
 };
 
 const links = [
