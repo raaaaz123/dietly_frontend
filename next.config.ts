@@ -33,6 +33,10 @@ const nextConfig: NextConfig = {
       // exercises") instead of the catalogue's anatomy terms.
       { source: "/exercises/muscle/waist", destination: "/exercises/muscle/abs", permanent: true },
       { source: "/exercises/muscle/hips", destination: "/exercises/muscle/glutes", permanent: true },
+      // Torqo (Engine Simulator) lists dietly.life/torqo as its developer website so
+      // AdMob can read /app-ads.txt from a real root domain (vercel.app can't).
+      { source: "/torqo", destination: "https://clefy-frontend.vercel.app/torqo/", permanent: false },
+      { source: "/torqo/:path*", destination: "https://clefy-frontend.vercel.app/torqo/:path*", permanent: false },
     ];
   },
   async headers() {
